@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Gabriel Leles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="menu">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre" class="sessao">
+            <h1>Sobre mim</h1>
+            <p>Olá! Meu nome é Gabriel Leles, tenho 24 anos e resido em Nova Era, MG. Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) e atuo profissionalmente como técnico de laboratório nas obras de infraestrutura da rodovia BR-381. Minha rotina envolve a execução e a análise técnica de ensaios físicos em solo, asfalto e concreto. Em meus momentos de lazer, meu principal hobby é jogar, o que também estimula meu interesse por tecnologia e resolução de problemas lógicos.</p>
+        </section>
+
+        <section id="formacao" class="sessao">
+            <h1>Formação</h1>
+            <ul>
+                <li><strong>Ensino Superior:</strong> Cursando Análise e Desenvolvimento de Sistemas (ADS).</li>
+                <li><strong>Área Técnica:</strong> Técnico de Laboratório com especialidade em controle tecnológico de materiais de construção civil e domínio prático das normativas NBR 15087, NBR 12142 e protocolos do DNIT.</li>
+                <li><strong>Idiomas:</strong> Português (Nativo) e Inglês (Intermediário).</li>
+            </ul>
+        </section>
+
+        <section id="portfolio" class="sessao">
+            <h1>Portfólio</h1>
+            <div class="projeto">
+                <h3>Sistema Web para Gestão de Dados Laboratoriais</h3>
+                <p>Projeto em desenvolvimento para o curso de ADS, focado em digitalizar o registro e a análise de resultados de ensaios técnicos. A aplicação tem como objetivo substituir o controle via planilhas manuais por um gerenciamento escalável em banco de dados, unindo a engenharia civil à tecnologia da informação.</p>
+                <a href="https://github.com/GBLeles" target="_blank">Acessar perfil e repositórios no GitHub</a>
+            </div>
+        </section>
+
+        <section id="contato" class="sessao">
+            <h1>Contato</h1>
+            <form id="formulario-contato">
+                <div class="grupo-input">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome">
+                </div>
+                <div class="grupo-input">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div class="grupo-input">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+                </div>
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+            <div id="mensagem-sucesso" class="oculto">Mensagem enviada com sucesso!</div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

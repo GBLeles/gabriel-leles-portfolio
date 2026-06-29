@@ -1,0 +1,116 @@
+:root {
+    --fundo: #f8f9fa;
+    --texto: #212529;
+    --primaria: #0d6efd;
+    --branca: #ffffff;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--fundo);
+    color: var(--texto);
+    scroll-behavior: smooth;
+}
+
+header {
+    background-color: var(--primaria);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 1rem 0;
+}
+
+.menu li {
+    margin: 0 15px;
+}
+
+.menu a {
+    color: var(--branca);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+main {
+    margin-top: 80px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sessao {
+    background-color: var(--branca);
+    width: 100%;
+    max-width: 700px;
+    margin-bottom: 30px;
+    padding: 25px;
+    border-radius: 6px;
+    border: 1px solid #dee2e6;
+}
+
+h1 {
+    color: var(--primaria);
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 8px;
+    margin-top: 0;
+}
+
+.grupo-input {
+    margin-bottom: 15px;
+}
+
+.grupo-input label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.grupo-input input, .grupo-input textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: var(--primaria);
+    color: var(--branca);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #0b5ed7;
+}
+
+.oculto {
+    display: none;
+}
+
+#mensagem-sucesso {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border: 1px solid #badbcc;
+    border-radius: 4px;
+    text-align: center;
+}
